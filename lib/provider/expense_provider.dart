@@ -1,11 +1,11 @@
 import 'dart:convert';
 import 'dart:math';
 
-import 'package:expense_management/expense_model.dart';
-import 'package:expense_management/hive_services.dart';
+import 'package:expense_management/models/expense_model.dart';
+import 'package:expense_management/services/hive_services.dart';
 import 'package:expense_management/main.dart';
-import 'package:expense_management/monthly_chart_model.dart';
-import 'package:expense_management/user_data_model.dart';
+import 'package:expense_management/models/monthly_chart_model.dart';
+import 'package:expense_management/models/user_data_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:http/http.dart' as http;

@@ -1,15 +1,15 @@
-import 'package:expense_management/category.dart';
-import 'package:expense_management/expense_provider.dart';
-import 'package:expense_management/hive_services.dart';
-import 'package:expense_management/login.dart';
+import 'package:expense_management/models/category_model.dart';
+import 'package:expense_management/provider/expense_provider.dart';
+import 'package:expense_management/services/hive_services.dart';
+import 'package:expense_management/views/login.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:provider/provider.dart';
 
-class DesktopDashboard extends StatelessWidget {
-  DesktopDashboard({super.key});
+class MobileDashboard extends StatelessWidget {
+  MobileDashboard({super.key});
 
   final List<CategoryModel> allCategories = [
     CategoryModel(id: 1, name: "Food", type: "expense"),
@@ -260,7 +260,6 @@ class DesktopDashboard extends StatelessWidget {
                                   ),
                                 ),
                                 child: Container(
-                                  width: MediaQuery.sizeOf(context).width * 0.4,
                                   // Hug height
                                   padding: const EdgeInsets.fromLTRB(
                                     20,
@@ -643,7 +642,7 @@ class DesktopDashboard extends StatelessWidget {
                       ),
                       SizedBox(
                         height: 40.0,
-                        width: MediaQuery.sizeOf(context).width * 0.2,
+                        width: MediaQuery.sizeOf(context).width * 0.5,
                         child: TextFormField(
                           cursorHeight: 15.0,
                           decoration: InputDecoration(
@@ -983,7 +982,7 @@ class DesktopDashboard extends StatelessWidget {
                       ),
                       SizedBox(
                         height: 40.0,
-                        width: MediaQuery.sizeOf(context).width * 0.2,
+                        width: MediaQuery.sizeOf(context).width * 0.5,
                         child: TextFormField(
                           cursorHeight: 15.0,
                           decoration: InputDecoration(

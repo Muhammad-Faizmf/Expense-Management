@@ -1,16 +1,16 @@
-import 'package:expense_management/expense_provider.dart';
-import 'package:expense_management/signup.dart';
+import 'package:expense_management/provider/expense_provider.dart';
+import 'package:expense_management/views/login.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-class LoginScreen extends StatefulWidget {
-  const LoginScreen({super.key});
+class SignUpScreen extends StatefulWidget {
+  const SignUpScreen({super.key});
 
   @override
-  State<LoginScreen> createState() => _LoginScreenState();
+  State<SignUpScreen> createState() => _SignUpScreenState();
 }
 
-class _LoginScreenState extends State<LoginScreen> {
+class _SignUpScreenState extends State<SignUpScreen> {
   final _formKey = GlobalKey<FormState>();
   final TextEditingController _userIdController = TextEditingController();
   final TextEditingController _passwordController = TextEditingController();
@@ -39,7 +39,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   Text(
-                    'Login',
+                    'Sign Up',
                     style: Theme.of(context).textTheme.headlineMedium,
                   ),
                   const SizedBox(height: 32),
@@ -87,20 +87,20 @@ class _LoginScreenState extends State<LoginScreen> {
                           // Handle login logic here
                           final userId = _userIdController.text;
                           final password = _passwordController.text;
-                          provider.loginUser(userId, password, context);
+                          await provider.registerUser(userId, password);
                         }
                       },
-                      child: const Text('Login'),
+                      child: const Text('Signup'),
                     ),
                   ),
                   TextButton(
                     onPressed: () {
                       Navigator.push(
                         context,
-                        MaterialPageRoute(builder: (context) => SignUpScreen()),
+                        MaterialPageRoute(builder: (context) => LoginScreen()),
                       );
                     },
-                    child: Text("Sign up"),
+                    child: Text("Login"),
                   ),
                 ],
               ),

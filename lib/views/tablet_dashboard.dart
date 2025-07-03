@@ -1,7 +1,7 @@
-import 'package:expense_management/category.dart';
-import 'package:expense_management/expense_provider.dart';
-import 'package:expense_management/hive_services.dart';
-import 'package:expense_management/login.dart';
+import 'package:expense_management/models/category_model.dart';
+import 'package:expense_management/provider/expense_provider.dart';
+import 'package:expense_management/services/hive_services.dart';
+import 'package:expense_management/views/login.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';

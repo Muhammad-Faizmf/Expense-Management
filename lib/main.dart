@@ -1,12 +1,12 @@
 // ignore_for_file: public_member_api_docs, sort_constructors_first
-import 'package:expense_management/desktop_dashboard.dart';
-import 'package:expense_management/expense_provider.dart';
-import 'package:expense_management/mobile_dashboard.dart';
-import 'package:expense_management/tablet_dashboard.dart';
+import 'package:expense_management/views/desktop_dashboard.dart';
+import 'package:expense_management/provider/expense_provider.dart';
+import 'package:expense_management/views/mobile_dashboard.dart';
+import 'package:expense_management/views/tablet_dashboard.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
-import 'package:expense_management/hive_services.dart';
-import 'package:expense_management/login.dart';
+import 'package:expense_management/services/hive_services.dart';
+import 'package:expense_management/views/login.dart';
 import 'package:provider/provider.dart';
 import 'package:responsive_builder/responsive_builder.dart';
 
