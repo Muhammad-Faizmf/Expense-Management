@@ -35,7 +35,7 @@ class ExpenseProvider extends ChangeNotifier {
     };
 
     var uri = Uri.parse(
-      "http://localhost:4000/transaction/getMonthlySummary?userId=${HiveService.getUserId()}",
+      "http://172.17.1.78:4000/transaction/getMonthlySummary?userId=${HiveService.getUserId()}",
     );
 
     try {
@@ -72,7 +72,7 @@ class ExpenseProvider extends ChangeNotifier {
     EasyLoading.show(status: "registering user...");
     Map<String, String> requestHeaders = {'Accept': 'application/json'};
 
-    var uri = Uri.parse("http://localhost:4000/register");
+    var uri = Uri.parse("http://172.17.1.78:4000/register");
 
     try {
       var response = await http
@@ -102,7 +102,7 @@ class ExpenseProvider extends ChangeNotifier {
     EasyLoading.show(status: "logging user...");
     Map<String, String> requestHeaders = {'Accept': 'application/json'};
 
-    var uri = Uri.parse("http://localhost:4000/login");
+    var uri = Uri.parse("http://172.17.1.78:4000/login");
 
     try {
       var response = await http
@@ -152,7 +152,7 @@ class ExpenseProvider extends ChangeNotifier {
     };
 
     var uri = Uri.parse(
-      "http://localhost:4000/transaction/getTransaction?userId=${HiveService.getUserId()}",
+      "http://172.17.1.78:4000/transaction/getTransaction?userId=${HiveService.getUserId()}",
     );
 
     try {
@@ -202,7 +202,7 @@ class ExpenseProvider extends ChangeNotifier {
       "authorization": "bearer ${HiveService.getToken()}",
     };
 
-    var uri = Uri.parse("http://localhost:4000/transaction/addTransaction");
+    var uri = Uri.parse("http://172.17.1.78:4000/transaction/addTransaction");
 
     try {
       var response = await http
@@ -286,7 +286,7 @@ class ExpenseProvider extends ChangeNotifier {
     };
 
     var uri = Uri.parse(
-      "http://localhost:4000/transaction/updateTransaction?id=$id",
+      "http://172.17.1.78:4000/transaction/updateTransaction?id=$id",
     );
 
     try {
@@ -363,7 +363,7 @@ class ExpenseProvider extends ChangeNotifier {
     };
 
     var uri = Uri.parse(
-      "http://localhost:4000/transaction/deleteTransaction?id=$id",
+      "http://172.17.1.78:4000/transaction/deleteTransaction?id=$id",
     );
 
     try {
